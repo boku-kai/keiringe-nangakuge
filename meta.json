@@ -1,0 +1,31 @@
+{
+ "id": "w275",
+ "repo": "keiringe-nangakuge",
+ "repository": "https://github.com/boku-kai/keiringe-nangakuge",
+ "title": "渓林偈・南嶽偈",
+ "writer": "宗峰妙超",
+ "script": "墨跡",
+ "era": "鎌倉",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Keiringe_Nangakuge.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/68/Keiringe_Nangakuge.jpg",
+   "width": 312,
+   "height": 469,
+   "license": "Public domain",
+   "artist": "Shūhō Myōchō",
+   "credit": "[1]",
+   "description": "Keiringe, Nangakuge (渓林偈、南獄偈). Keiringe is a poem about nature's great harmony when Shūhō Myōchō looked at a copse in late fall; Nangakuge is a poem about the grandeur of Mount Heng and the admiration for the Chinese emperor. Two hanging scrolls. Located at Masaki Art Museum (正木美術館, Masaki bijutsuka",
+   "date": "14th centurydate QS:P,+1350-00-00T00:00:00Z/7"
+  }
+ ],
+ "books": []
+}
